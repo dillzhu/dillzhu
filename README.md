@@ -1,10 +1,25 @@
-## Hi there 👋
+### Hi there, I'm Yizhong Zhu (朱一中) 👋
 
-I'm a graduate student dedicated to **ab-initio simulation** and algorithm development. My journey involves crafting efficient software and exploring the power of **High-Performance Computing (HPC)** through **MPI** and **CUDA**, while constantly learning about the underlying hardware architectures.
+M.S. student in the School of Physics at **Beihang University (北京航空航天大学)**. My research focuses on computational condensed matter physics, density functional theory (DFT), and regional electronic response theory within the Projector Augmented-Wave (PAW) formalism.
 
-Outside of my research, I’m a tech enthusiast who loves:
-* 🌐 Customizing **OpenWRT** for better networking.
-* 🧠 Building **AI Agents** and exploring **LLM Role-playing**.
-* 🎨 Playing with **Diffusion models** for creative image generation.
+---
 
-Always open to collaboration on scientific computing or AI-related projects!
+#### 🔬 Research & Computational Stack
+
+* **Theoretical Focus:** First-principles calculations, regional electronic response theory (PAW-based), and machine-learning interatomic potentials (MLIPs).
+* **Simulation & Modeling:** `VASP` (including VTST), `CP2K`, `ASE`, `VASPKIT`, `MACE`, `Spglib`, `VESTA`, `COMSOL`.
+* **HPC & Workflows:** Slurm workload management, Apptainer/Docker containerization, C++ (`Eigen`), Python, and automated job-monitoring/post-processing scripts.
+
+---
+
+#### 🛠️ Homelab & Development
+
+* **Infrastructure:** Self-hosted NAS (`fnOS` / `QNAP`), `OpenWrt` networking (`SmartDNS`, IPv6/nftables), Dockerized reverse proxies (`Nginx`), and automated SSL management.
+* **Daily Environment:** `macOS` (Apple Silicon), `Linux` (Rocky Linux / RHEL), `VS Code`, `Vim`, `FFmpeg`.
+
+---
+
+#### 📫 Connect & More
+
+* **Affiliation:** School of Physics, Beihang University, Beijing, China
+* **Interests:** Computational Physics · Linux & Self-Hosting · Portrait Photography & Visual Design
